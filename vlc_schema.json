@@ -1,0 +1,86 @@
+{
+    "Agent_code": {
+        "type": "string",
+        "description": "Agent code from document header"
+    },
+    "Insurer_name": {
+        "type": "string",
+        "description": "Insurance company name"
+    },
+    "Year_and_month": {
+        "type": "string",
+        "description": "Year and month in YYYY-MM format"
+    },
+    "Expiration_date": {
+        "type": "date",
+        "description": "Date in YYYY-MM-DD format from 'Verval datum', 'V.V.D.', 'Verv. Dat.', 'Notadatum', or 'Prol.tot' columns"
+    },
+    "Policy_number": {
+        "type": "string",
+        "description": "Policy number"
+    },
+    "Package_number": {
+        "type": "string",
+        "description": "Package number from 'Pakketnr' column"
+    },
+    "Claim_number": {
+        "type": "string",
+        "description": "Claim number"
+    },
+    "Internal_Claim_number": {
+        "type": "string",
+        "description": "Internal claim reference number"
+    },
+    "Insurer": {
+        "type": "string",
+        "description": "Insurer's claim number"
+    },
+    "Branch_code": {
+        "type": "string",
+        "description": "Branch code from 'Branche', 'Product', or 'BR.' column"
+    },
+    "License_plate": {
+        "type": "string",
+        "description": "Vehicle license plate number"
+    },
+    "Transaction_Type": {
+        "type": "string",
+        "description": "Transaction type from 'Specificatie' column"
+    },
+    "Description": {
+        "type": "text",
+        "description": "Description from 'naam' column"
+    },
+    "Term": {
+        "type": "string",
+        "description": "Term from 'BT' or 'Termijn' column"
+    },
+    "Gross_Premium": {
+        "type": "string",
+        "description": "Gross Premium from 'Nota Subtotaal' row only. Extract from columns: 'Bruto Premie', 'Premie Bedrag', 'Premie', or 'Bruto'. Format: 9.999,00 (period for thousands, comma for decimals)"
+    },
+    "Insurance_tax": {
+        "type": "string",
+        "description": "Insurance Tax from 'Nota Subtotaal' row only. Extract from columns: 'Assbel', 'Assurantie Belasting', 'Ass Bel.', or 'AB'. Format: 9.999,00"
+    },
+    "Costs": {
+        "type": "string",
+        "description": "Costs from 'Nota Subtotaal' row only. Extract from 'Kosten' or 'Cost' column. Format: 9.999,00"
+    },
+    "Prolongatie_Premie": {
+        "type": "string",
+        "description": "Prolongatie Premium from 'Nota Subtotaal' row only. Can be represented with column names: 'Met verzekerningnemer te verrekenen', 'incassobedrag', 'Totaal Bruto', 'inc.bedrag', or 'Incasso'. Format: 9.999,00"
+    },
+    "Comission": {
+        "type": "string",
+        "description": "Commission from 'Nota Subtotaal' row only. Extract from 'Provisie', 'Prov', or 'Commission' column. If minus sign appears after number (e.g., '23-'), move it before (e.g., '-23'). Format: 9.999,00"
+    },
+    "Net_ammount": {
+        "type": "string",
+        "description": "Net Amount from 'Nota Subtotaal' row only. Extract from columns: 'Totaal RC', 'totaal', 'Netto', or 'Net Amount'. Format: 9.999,00. If Net_Amount column is not present in the document, calculate it as: Net Amount = (Gross_Premium * 1.21) + Costs - Commission"
+    },
+    "Insured_amount": {
+        "type": "string",
+        "description": "Insured Amount from 'Nota Subtotaal' row only. Extract from columns: 'Verz. Som', 'Verzekerd bedrag', or 'Insured Amount'"
+    }
+}
